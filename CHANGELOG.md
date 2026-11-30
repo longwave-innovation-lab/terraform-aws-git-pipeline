@@ -1,3 +1,16 @@
+## [3.3.0](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/compare/v3.2.0...v3.3.0) (2026-11-30)
+
+
+### Features
+
+* **ecr:** pipeline now can be deployed without ECR ([88f4705](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/88f4705ae9c33d458132bd84f78c25e698ba9a11))
+* opt-in tag trigger ([8a6b2e2](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/8a6b2e2d63bebd42e38384ddab53ef26077a7c81))
+
+
+### Bug Fixes
+
+* changed default value for 'source_file_path_filters' closes [#16](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/issues/16) ([998836d](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/998836df456bd746d6d7fbaf8bee84c39166ec60))
+
 ## [3.2.0](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/compare/v3.1.1...v3.2.0) (2026-10-06)
 
 
@@ -40,21 +53,4 @@
 * more grammar changes ([3048483](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/30484831ff088f2186121e3bac1f49cbe77c1fac))
 * now codepipeline_type must be uppercase, defualt is V2 ([c600362](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/c6003620f77afb89c509268bcd99468080f596b2))
 * removed wrong condition on source stage that was overriding pr changes ([ab64db5](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/ab64db52702ac99f2c4b8bd2e712779b38c013bd))
-
-## [2.0.0](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/compare/v1.0.1...v2.0.0) (2026-04-10)
-
-
-### ⚠ BREAKING CHANGES
-
-* Codecommit filtering works, path are glob patterns, unit testing closes, changed name of path filter variable #11
-
-### Features
-
-* Codecommit filtering works, path are glob patterns, unit testing closes, changed name of path filter variable [#11](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/issues/11) ([26640a7](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/26640a76497cdd76e77a60f2df561a5a8f4b8e2e))
-* codecommit path filter first draft [#11](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/issues/11) ([398897d](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/398897dcc5ae238b1761f7f8fd3e9d172b9b774a))
-
-
-### Bug Fixes
-
-* **ci:** mdlint now wait for doctoc to run ([7a1d831](https://github.com/longwave-innovation-lab/terraform-aws-git-pipeline/commit/7a1d8319183f2f7635f8104e5eaf66a2df369f0a))
 
